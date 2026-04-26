@@ -1,38 +1,136 @@
-.App {
-  text-align: center;
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500&family=Playfair+Display:ital@1&display=swap');
+
+body {
+  background-color: #ffffff;
+  color: #a7a7a7;
+  font-family: 'Sarabun', 'Courier New', monospace;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  min-height: 100vh;
+  padding: 140px 20px;
 }
 
-.App-link {
-  color: #61dafb;
+.card {
+  width: 100%;
+  max-width: 450px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+.title {
+  text-align: center;
+  letter-spacing: 6px;
+  font-size: 1.8rem;
+  font-weight: 300;
+  color: #a3a3a3;
+  text-shadow: none;
+  margin-bottom: 4px;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+}
+
+.id-badge {
+  font-size: 10px;
+  text-align: center;
+  color: #cacaca;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  background: #fff;
+  color: #c2c2c2;
+  border: 1px solid #b4b4b4;
+  border-radius: 12px;
+  padding: 15px;
+  box-sizing: border-box;
+  resize: none;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.3s;
+  box-shadow: inset 0 1px 4px rgba(244,167,187,0.1);
+}
+
+textarea:focus {
+  border-color: #8d8d8d;
+  box-shadow: 0 0 0 3px rgba(235, 232, 232, 0.712);
+}
+
+textarea::placeholder {
+  color: #c0c0c0;
+}
+
+button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #e2dbdb, #b4b4b4);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 500;
+  font-family: inherit;
+  letter-spacing: 2px;
+  font-size: 0.85rem;
+  transition: all 0.3s;
+  box-shadow: 0 2px 8px rgb(255, 255, 255);
+}
+
+button:hover {
+  background: linear-gradient(135deg, #a1a1a1, #8f8f8f);
+  box-shadow: 0 4px 16px rgb(184, 184, 184);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+.list {
+  margin-top: 40px;
+}
+
+.item {
+  background: #fff;
+  padding: 15px 18px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  border-left: 3px solid #888888;
+  word-wrap: break-word;
+  box-shadow: 0 2px 8px rgba(244,167,187,0.15);
+  color: #979797;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.empty-msg {
+  color: #a8a8a8;
+  text-align: center;
+  font-style: italic;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 899px) {
+  .container {
+    padding: 130px 16px;
   }
-  to {
-    transform: rotate(360deg);
-  }
+}
+
+.lace-photo-frame {
+  width: 50%;
+  height: 300px;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  
+  /* นำรูปภาพลูกไม้มาทำเป็น Mask */
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: repeat-x;
+  -webkit-mask-position: bottom;
 }
